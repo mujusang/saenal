@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘이 새날 — 날짜가 아니라 마음이 날을 가르지</title>
+<meta name="description" content="날짜가 아니라 마음이 날을 가르지 — 2027 새해 안부">
+<link rel="canonical" href="https://mujusang.github.io/saenal/">
+<meta name="theme-color" content="#f8f4ec">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="오늘이 새날">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="오늘이 새날">
+<meta property="og:description" content="날짜가 아니라 마음이 날을 가르지 — 2027 새해 안부">
+<meta property="og:image" content="https://mujusang.github.io/saenal/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="오늘이 새날 — 날짜가 아니라 마음이 날을 가르지">
+<meta property="og:url" content="https://mujusang.github.io/saenal/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오늘이 새날">
+<meta name="twitter:description" content="날짜가 아니라 마음이 날을 가르지 — 2027 새해 안부">
+<meta name="twitter:image" content="https://mujusang.github.io/saenal/og-image.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f6f1e7'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23b0704a' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23c4a068'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="cover.jpg">
+
+<style>
+  :root {
+    --paper: #f8f4ec;
+    --paper-deep: #f1eadc;
+    --ink: #2f2a24;
+    --ink-soft: #4a4238;
+    --muted: #8a7d6c;
+    --terra: #b0704a;
+    --gold: #c4a068;
+    --card: #fffdf8;
+    --serif: 'Gowun Batang', 'Noto Serif KR', 'Nanum Myeongjo', 'Apple SD Gothic Neo', serif;
+    --sans: 'Noto Serif KR', 'Gowun Batang', serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  body::before {
+    content: "";
+    position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(120% 70% at 12% -8%, rgba(232, 214, 190, .55) 0%, rgba(232, 214, 190, 0) 60%),
+      radial-gradient(100% 60% at 100% 104%, rgba(226, 214, 196, .5) 0%, rgba(226, 214, 196, 0) 60%),
+      var(--paper);
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(56px, 13vw, 96px) 22px clamp(26px, 5vw, 40px);
+    text-align: center;
+    isolation: isolate;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; z-index: -1;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: 50% 30%;
+    opacity: .16;
+    filter: blur(1.2px) saturate(.92);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,.55) 55%, rgba(0,0,0,0) 100%);
+            mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,.55) 55%, rgba(0,0,0,0) 100%);
+  }
+  .kicker {
+    margin: 0 0 10px;
+    font-family: var(--sans);
+    font-size: 14px;
+    letter-spacing: .34em;
+    color: var(--terra);
+  }
+  h1 {
+    margin: 0;
+    font-weight: 700;
+    font-size: clamp(40px, 11.5vw, 62px);
+    letter-spacing: .16em;
+    text-indent: .16em;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .sub {
+    margin: 14px 0 0;
+    font-size: clamp(16px, 4.5vw, 20px);
+    letter-spacing: .02em;
+    color: var(--ink-soft);
+  }
+  .rule {
+    width: 64px; height: 1px; margin: 22px auto 20px;
+    background: linear-gradient(90deg, transparent, var(--gold) 20%, var(--gold) 80%, transparent);
+    position: relative;
+  }
+  .rule::after {
+    content: "";
+    position: absolute; left: 50%; top: 50%;
+    width: 6px; height: 6px; margin: -3px 0 0 -3px;
+    border-radius: 50%; background: var(--gold);
+  }
+  .greet {
+    margin: 0 auto;
+    max-width: 21em;
+    font-size: clamp(15px, 4vw, 17.5px);
+    line-height: 1.95;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- Player ---------- */
+  .player {
+    padding: 8px 18px clamp(34px, 7vw, 52px);
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .frame {
+    width: min(100%, 392px);
+    aspect-ratio: 9 / 16;
+    max-height: 74vh;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #17130f;
+    box-shadow:
+      0 1px 0 rgba(255,255,255,.6) inset,
+      0 18px 40px -18px rgba(70, 52, 34, .45),
+      0 2px 6px rgba(70, 52, 34, .14);
+    border: 6px solid #fffaf0;
+  }
+  .frame iframe {
+    display: block; width: 100%; height: 100%; border: 0;
+  }
+  .player-links {
+    margin-top: 22px;
+    display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
+  }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 46px;
+    padding: 0 24px;
+    border-radius: 999px;
+    font-family: var(--sans);
+    font-size: 15px;
+    letter-spacing: .04em;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform .12s ease, box-shadow .12s ease, background-color .12s ease;
+  }
+  .btn:active { transform: scale(.97); }
+  .btn-primary {
+    color: #fffaf2;
+    background: linear-gradient(180deg, #b97a52 0%, #a5643f 100%);
+    box-shadow: 0 8px 18px -8px rgba(140, 84, 50, .65);
+    border: 0;
+  }
+  .btn-ghost {
+    color: var(--terra);
+    background: rgba(255, 253, 248, .7);
+    border: 1px solid rgba(176, 112, 74, .45);
+  }
+
+  /* ---------- Lyrics ---------- */
+  .lyrics {
+    margin: 0 auto;
+    padding: clamp(30px, 7vw, 52px) clamp(18px, 5vw, 32px) clamp(26px, 6vw, 44px);
+    max-width: 640px;
+    background: rgba(255, 253, 248, .72);
+    border-top: 1px solid rgba(196, 160, 104, .38);
+    border-bottom: 1px solid rgba(196, 160, 104, .38);
+    border-radius: 4px;
+    text-align: center;
+  }
+  .lyrics h2 {
+    margin: 0 0 6px;
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: .4em;
+    text-indent: .4em;
+    color: var(--terra);
+  }
+  .verse {
+    margin: 0;
+    padding: 26px 0 4px;
+    font-size: clamp(16.5px, 4.4vw, 19.5px);
+    line-height: 2.15;
+    letter-spacing: .015em;
+    color: #3a332b;
+    word-break: keep-all;
+  }
+  .verse p { margin: 0; }
+  .orn {
+    margin: 24px auto 0;
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    color: var(--gold);
+    font-size: 12px;
+  }
+  .orn::before, .orn::after {
+    content: ""; width: 34px; height: 1px; background: rgba(196, 160, 104, .55);
+  }
+  .verse-ending {
+    margin-top: 28px;
+    font-size: clamp(18px, 5vw, 22px);
+    letter-spacing: .12em;
+    color: var(--ink);
+  }
+
+  /* ---------- Footer ---------- */
+  .sign {
+    padding: clamp(34px, 8vw, 56px) 22px calc(clamp(30px, 6vw, 44px) + env(safe-area-inset-bottom));
+    text-align: center;
+  }
+  .sign-name {
+    margin: 0 0 20px;
+    font-size: clamp(19px, 5.2vw, 23px);
+    letter-spacing: .18em;
+    text-indent: .18em;
+    color: var(--ink);
+  }
+  .fine {
+    margin: 14px 0 0;
+    font-family: var(--sans);
+    font-size: 12.5px;
+    letter-spacing: .08em;
+    color: var(--muted);
+  }
+
+  /* ---------- Toast ---------- */
+  .toast {
+    position: fixed;
+    left: 50%; bottom: calc(26px + env(safe-area-inset-bottom));
+    transform: translate(-50%, 16px);
+    padding: 11px 22px;
+    border-radius: 999px;
+    background: rgba(47, 42, 36, .92);
+    color: #fbf6ec;
+    font-family: var(--sans);
+    font-size: 14px;
+    letter-spacing: .03em;
+    opacity: 0; pointer-events: none;
+    transition: opacity .22s ease, transform .22s ease;
+    z-index: 10;
+    white-space: nowrap;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (min-width: 720px) {
+    .hero { padding-top: 104px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .btn, .toast { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-bg" src="cover.jpg" alt="" aria-hidden="true">
+  <p class="kicker">2027 새해 안부</p>
+  <h1>오늘이 새날</h1>
+  <p class="sub">날짜가 아니라 마음이 날을 가르지</p>
+  <div class="rule" aria-hidden="true"></div>
+  <p class="greet">한 해의 끝자락에서 잠시 숨을 고르시라고,<br>따뜻한 차 한 잔처럼 노래 한 곡 올립니다.</p>
+</header>
+
+<main>
+  <section class="player" aria-label="노래 듣기">
+    <div class="frame">
+      <iframe src="https://www.youtube.com/embed/ojwOxq05Ods?rel=0"
+              title="오늘이 새날"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+    </div>
+    <div class="player-links">
+      <a class="btn btn-primary" href="https://youtu.be/ojwOxq05Ods" target="_blank" rel="noopener">유튜브에서 크게 보기</a>
+    </div>
+  </section>
+
+  <section class="lyrics" aria-label="가사">
+    <h2>가사</h2>
+
+    <div class="verse">
+      <p>달력 한 장이 찢겨 나간다고</p>
+      <p>어제의 내가 저절로 바뀌는 건 아니네</p>
+      <p>이미 건넌 강을 자꾸 돌아보면</p>
+      <p>발밑의 오늘마저 놓치게 되네</p>
+    </div>
+    <div class="orn" aria-hidden="true">✦</div>
+
+    <div class="verse">
+      <p>마음속에 묶어 둔 작은 서운함</p>
+      <p>안 풀고 품어 봐야 결국 내 손해인 것을</p>
+      <p>먼저 건네는 미안하단 한마디</p>
+      <p>고맙다 건네는 짧은 안부 하나</p>
+    </div>
+    <div class="orn" aria-hidden="true">✦</div>
+
+    <div class="verse">
+      <p>결국 내가 서 있는 오늘 이 자리가</p>
+      <p>한 해의 끝이자 첫날이라네</p>
+      <p>묵은 마음을 털어 내야</p>
+      <p>새 아침이 들어설 자리가 생기지</p>
+      <p>달력이 넘어가는 날이 아니어도</p>
+      <p>비우는 날마다, 오늘이 새날</p>
+    </div>
+    <div class="orn" aria-hidden="true">✦</div>
+
+    <div class="verse">
+      <p>오는 것도 가는 것도 한 줄기 바람</p>
+      <p>바뀐 건 시간일까, 아니면 내 마음일까</p>
+      <p>따뜻한 차 한 잔 앞에 두고서</p>
+      <p>그저 오늘을 맑게 다시 여네</p>
+    </div>
+    <div class="orn" aria-hidden="true">✦</div>
+
+    <div class="verse">
+      <p>결국 내가 서 있는 오늘 이 자리가</p>
+      <p>한 해의 끝이자 첫날이라네</p>
+      <p>묵은 마음을 털어 내야</p>
+      <p>새 아침이 들어설 자리가 생기지</p>
+      <p>비우는 날마다, 오늘이 새날</p>
+    </div>
+    <div class="orn" aria-hidden="true">✦</div>
+
+    <div class="verse">
+      <p>어제를 비우니 오늘이 열리네</p>
+      <p>당신의 하루가 평안하기를</p>
+      <p class="verse-ending">오늘이 새날</p>
+    </div>
+  </section>
+</main>
+
+<footer class="sign">
+  <p class="sign-name">박종익 드림</p>
+  <button id="copyBtn" class="btn btn-ghost" type="button">링크 복사하기</button>
+  <p class="fine">mujusang.github.io/saenal</p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copyBtn');
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if (timer) clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  btn.addEventListener('click', function () {
+    var url = 'https://mujusang.github.io/saenal/';
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('링크를 복사했습니다');
+      }, function () {
+        showToast(fallbackCopy(url) ? '링크를 복사했습니다' : '주소창의 링크를 복사해 주세요');
+      });
+    } else {
+      showToast(fallbackCopy(url) ? '링크를 복사했습니다' : '주소창의 링크를 복사해 주세요');
+    }
+  });
+})();
+</script>
+</body>
+</html>
